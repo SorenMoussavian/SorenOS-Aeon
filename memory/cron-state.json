@@ -121,5 +121,15 @@
     "consecutive_failures": 1,
     "success_rate": 0,
     "last_error": "codex: codex exited 1: {\"type\":\"thread.started\",\"thread_id\":\"01a26bae-b8c8-73c2-86c3-05d37d632f34\"} {\"type\":\"turn.started\"} {\"type\":\"error\",\"messag"
+  },
+  "executor-mcp": {
+    "last_status": "failed",
+    "last_failed": "2026-12-12T19:16:19Z",
+    "total_runs": 1,
+    "total_successes": 0,
+    "total_failures": 1,
+    "consecutive_failures": 1,
+    "success_rate": 0,
+    "last_error": "codex: codex exited 1: {\"type\":\"thread.started\",\"thread_id\":\"01a26baf-072f-7a22-b463-0cf81adeb5a8\"} {\"type\":\"turn.started\"} {\"type\":\"error\",\"messag"
   }
 }
