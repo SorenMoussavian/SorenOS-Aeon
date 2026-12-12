@@ -111,5 +111,15 @@
     "consecutive_failures": 1,
     "success_rate": 0,
     "last_error": "codex: codex exited 1: {\"type\":\"thread.started\",\"thread_id\":\"01a26bad-118b-76f3-b06b-21f115eeb631\"} {\"type\":\"turn.started\"} {\"type\":\"error\",\"messag"
+  },
+  "bd-radar": {
+    "last_status": "failed",
+    "last_failed": "2026-12-12T19:15:58Z",
+    "total_runs": 1,
+    "total_successes": 0,
+    "total_failures": 1,
+    "consecutive_failures": 1,
+    "success_rate": 0,
+    "last_error": "codex: codex exited 1: {\"type\":\"thread.started\",\"thread_id\":\"01a26bae-b8c8-73c2-86c3-05d37d632f34\"} {\"type\":\"turn.started\"} {\"type\":\"error\",\"messag"
   }
 }
