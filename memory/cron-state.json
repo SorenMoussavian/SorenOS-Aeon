@@ -21,5 +21,15 @@
     "success_rate": 0.26,
     "last_error": "codex: codex exited 1: {\"type\":\"thread.started\",\"thread_id\":\"01a26b68-8152-7542-9613-adfcde32617e\"} {\"type\":\"turn.started\"} {\"type\":\"error\",\"messag",
     "last_failed": "2026-12-12T17:59:18Z"
+  },
+  "autoresearch": {
+    "last_status": "failed",
+    "last_failed": "2026-12-12T19:11:55Z",
+    "total_runs": 1,
+    "total_successes": 0,
+    "total_failures": 1,
+    "consecutive_failures": 1,
+    "success_rate": 0,
+    "last_error": "codex: codex exited 1: {\"type\":\"thread.started\",\"thread_id\":\"01a26bab-0261-7461-8dcb-095ba06a9202\"} {\"type\":\"turn.started\"} {\"type\":\"error\",\"messag"
   }
 }
