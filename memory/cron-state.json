@@ -14,13 +14,13 @@
     "last_dispatch": "2026-12-12T17:58:34Z",
     "last_status": "failed",
     "last_success": "2026-11-15T14:43:07Z",
-    "total_runs": 38,
+    "total_runs": 39,
     "total_successes": 10,
-    "total_failures": 28,
-    "consecutive_failures": 28,
+    "total_failures": 29,
+    "consecutive_failures": 29,
     "success_rate": 0.26,
-    "last_error": "codex: codex exited 1: {\"type\":\"thread.started\",\"thread_id\":\"01a26b68-8152-7542-9613-adfcde32617e\"} {\"type\":\"turn.started\"} {\"type\":\"error\",\"messag",
-    "last_failed": "2026-12-12T17:59:18Z"
+    "last_error": "codex: codex exited 1: {\"type\":\"thread.started\",\"thread_id\":\"01a26bc0-6ee8-7482-b8f6-6bb24e7acf8a\"} {\"type\":\"turn.started\"} {\"type\":\"error\",\"messag",
+    "last_failed": "2026-12-12T19:35:19Z"
   },
   "autoresearch": {
     "last_status": "failed",
