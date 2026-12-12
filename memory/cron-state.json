@@ -161,5 +161,15 @@
     "consecutive_failures": 1,
     "success_rate": 0,
     "last_error": "codex: codex exited 1: {\"type\":\"thread.started\",\"thread_id\":\"01a26baf-e5b0-71c0-b43f-fb1b21a43b1d\"} {\"type\":\"turn.started\"} {\"type\":\"error\",\"messag"
+  },
+  "you-web-search": {
+    "last_status": "failed",
+    "last_failed": "2026-12-12T19:17:52Z",
+    "total_runs": 1,
+    "total_successes": 0,
+    "total_failures": 1,
+    "consecutive_failures": 1,
+    "success_rate": 0,
+    "last_error": "codex: codex exited 1: {\"type\":\"thread.started\",\"thread_id\":\"01a26bb0-6e76-78f1-9e71-a95b16ab4f8a\"} {\"type\":\"turn.started\"} {\"type\":\"error\",\"messag"
   }
 }
