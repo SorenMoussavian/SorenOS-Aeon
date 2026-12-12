@@ -171,5 +171,15 @@
     "consecutive_failures": 1,
     "success_rate": 0,
     "last_error": "codex: codex exited 1: {\"type\":\"thread.started\",\"thread_id\":\"01a26bb0-6e76-78f1-9e71-a95b16ab4f8a\"} {\"type\":\"turn.started\"} {\"type\":\"error\",\"messag"
+  },
+  "github-filing-registry": {
+    "last_status": "failed",
+    "last_failed": "2026-12-12T19:19:02Z",
+    "total_runs": 1,
+    "total_successes": 0,
+    "total_failures": 1,
+    "consecutive_failures": 1,
+    "success_rate": 0,
+    "last_error": "codex: codex exited 1: {\"type\":\"thread.started\",\"thread_id\":\"01a26bb1-8900-7991-b919-9b02d84110a2\"} {\"type\":\"turn.started\"} {\"type\":\"error\",\"messag"
   }
 }
