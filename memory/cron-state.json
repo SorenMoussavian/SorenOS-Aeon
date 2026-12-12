@@ -241,5 +241,15 @@
     "consecutive_failures": 1,
     "success_rate": 0,
     "last_error": "codex: codex exited 1: {\"type\":\"thread.started\",\"thread_id\":\"01a26bc0-39c6-71f3-a725-26b54c34788b\"} {\"type\":\"turn.started\"} {\"type\":\"error\",\"messag"
+  },
+  "weekly-aeoncard": {
+    "last_status": "failed",
+    "last_failed": "2026-12-12T19:35:11Z",
+    "total_runs": 1,
+    "total_successes": 0,
+    "total_failures": 1,
+    "consecutive_failures": 1,
+    "success_rate": 0,
+    "last_error": "codex: codex exited 1: {\"type\":\"thread.started\",\"thread_id\":\"01a26bc0-5025-77d1-9a72-71fef948e5f2\"} {\"type\":\"turn.started\"} {\"type\":\"error\",\"messag"
   }
 }
