@@ -51,5 +51,15 @@
     "consecutive_failures": 1,
     "success_rate": 0,
     "last_error": "codex: codex exited 1: {\"type\":\"thread.started\",\"thread_id\":\"01a26bab-30be-7042-ae38-a63ea3e77992\"} {\"type\":\"turn.started\"} {\"type\":\"error\",\"messag"
+  },
+  "fleet-control": {
+    "last_status": "failed",
+    "last_failed": "2026-12-12T19:12:12Z",
+    "total_runs": 1,
+    "total_successes": 0,
+    "total_failures": 1,
+    "consecutive_failures": 1,
+    "success_rate": 0,
+    "last_error": "codex: codex exited 1: {\"type\":\"thread.started\",\"thread_id\":\"01a26bab-47a3-78a1-a081-b99a8c00092b\"} {\"type\":\"turn.started\"} {\"type\":\"error\",\"messag"
   }
 }
