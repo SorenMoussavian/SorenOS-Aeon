@@ -211,5 +211,15 @@
     "consecutive_failures": 1,
     "success_rate": 0,
     "last_error": "codex: codex exited 1: {\"type\":\"thread.started\",\"thread_id\":\"01a26bbd-8cb6-7803-bf68-9254c3fe53ea\"} {\"type\":\"turn.started\"} {\"type\":\"error\",\"messag"
+  },
+  "posthog-errors": {
+    "last_status": "failed",
+    "last_failed": "2026-12-12T19:34:07Z",
+    "total_runs": 1,
+    "total_successes": 0,
+    "total_failures": 1,
+    "consecutive_failures": 1,
+    "success_rate": 0,
+    "last_error": "codex: codex exited 1: {\"type\":\"thread.started\",\"thread_id\":\"01a26bbf-4e6e-7722-8a77-7d898045202c\"} {\"type\":\"turn.started\"} {\"type\":\"error\",\"messag"
   }
 }
