@@ -31,5 +31,15 @@
     "consecutive_failures": 1,
     "success_rate": 0,
     "last_error": "codex: codex exited 1: {\"type\":\"thread.started\",\"thread_id\":\"01a26bab-0261-7461-8dcb-095ba06a9202\"} {\"type\":\"turn.started\"} {\"type\":\"error\",\"messag"
+  },
+  "aeon-doctor": {
+    "last_status": "failed",
+    "last_failed": "2026-12-12T19:11:56Z",
+    "total_runs": 1,
+    "total_successes": 0,
+    "total_failures": 1,
+    "consecutive_failures": 1,
+    "success_rate": 0,
+    "last_error": "codex: codex exited 1: {\"type\":\"thread.started\",\"thread_id\":\"01a26baa-f6f7-72e0-8311-b39d8764dfbe\"} {\"type\":\"turn.started\"} {\"type\":\"error\",\"messag"
   }
 }
