@@ -55,14 +55,14 @@
     "last_dispatch": "2026-12-13T07:29:48Z"
   },
   "fleet-control": {
-    "last_status": "dispatched",
-    "last_failed": "2026-12-12T19:12:12Z",
-    "total_runs": 1,
+    "last_status": "failed",
+    "last_failed": "2026-12-13T07:30:55Z",
+    "total_runs": 2,
     "total_successes": 0,
-    "total_failures": 1,
-    "consecutive_failures": 1,
+    "total_failures": 2,
+    "consecutive_failures": 2,
     "success_rate": 0,
-    "last_error": "codex: codex exited 1: {\"type\":\"thread.started\",\"thread_id\":\"01a26bab-47a3-78a1-a081-b99a8c00092b\"} {\"type\":\"turn.started\"} {\"type\":\"error\",\"messag",
+    "last_error": "codex: codex exited 1: {\"type\":\"thread.started\",\"thread_id\":\"01a26e4f-97c4-7da3-b828-7f98857838ea\"} {\"type\":\"turn.started\"} {\"type\":\"error\",\"messag",
     "last_dispatch": "2026-12-13T07:29:48Z"
   },
   "aeon-update": {
