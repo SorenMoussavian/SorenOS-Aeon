@@ -66,14 +66,14 @@
     "last_dispatch": "2026-12-13T07:29:48Z"
   },
   "aeon-update": {
-    "last_status": "dispatched",
-    "last_failed": "2026-12-12T19:12:28Z",
-    "total_runs": 1,
+    "last_status": "failed",
+    "last_failed": "2026-12-13T07:30:54Z",
+    "total_runs": 2,
     "total_successes": 0,
-    "total_failures": 1,
-    "consecutive_failures": 1,
+    "total_failures": 2,
+    "consecutive_failures": 2,
     "success_rate": 0,
-    "last_error": "codex: codex exited 1: {\"type\":\"thread.started\",\"thread_id\":\"01a26bab-7e39-7301-b883-b407473c8d21\"} {\"type\":\"turn.started\"} {\"type\":\"error\",\"messag",
+    "last_error": "codex: codex exited 1: {\"type\":\"thread.started\",\"thread_id\":\"01a26e4f-9083-7433-a25d-c4e822037e01\"} {\"type\":\"turn.started\"} {\"type\":\"error\",\"messag",
     "last_dispatch": "2026-12-13T07:29:48Z"
   },
   "search-skill": {
