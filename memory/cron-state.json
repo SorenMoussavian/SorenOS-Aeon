@@ -44,14 +44,14 @@
     "last_dispatch": "2026-12-13T07:29:48Z"
   },
   "narrative-convergence": {
-    "last_status": "dispatched",
-    "last_failed": "2026-12-13T07:31:09Z",
-    "total_runs": 2,
+    "last_status": "failed",
+    "last_failed": "2026-12-13T23:05:07Z",
+    "total_runs": 3,
     "total_successes": 0,
-    "total_failures": 2,
-    "consecutive_failures": 2,
+    "total_failures": 3,
+    "consecutive_failures": 3,
     "success_rate": 0,
-    "last_error": "codex: codex exited 1: {\"type\":\"thread.started\",\"thread_id\":\"01a26e4f-cabe-7492-8077-d4440699e300\"} {\"type\":\"turn.started\"} {\"type\":\"error\",\"messag",
+    "last_error": "codex: codex exited 1: {\"type\":\"thread.started\",\"thread_id\":\"01a271a6-d6c6-7b03-a8e4-5774e1da7c33\"} {\"type\":\"turn.started\"} {\"type\":\"error\",\"messag",
     "last_dispatch": "2026-12-13T23:04:04Z"
   },
   "fleet-control": {
