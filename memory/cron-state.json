@@ -162,14 +162,14 @@
     "last_error": "codex: codex exited 1: {\"type\":\"thread.started\",\"thread_id\":\"01a26baf-72fc-7620-9416-245b4fe86601\"} {\"type\":\"turn.started\"} {\"type\":\"error\",\"messag"
   },
   "pr-review": {
-    "last_status": "dispatched",
-    "last_failed": "2026-12-12T19:17:16Z",
-    "total_runs": 1,
+    "last_status": "failed",
+    "last_failed": "2026-12-13T07:30:36Z",
+    "total_runs": 2,
     "total_successes": 0,
-    "total_failures": 1,
-    "consecutive_failures": 1,
+    "total_failures": 2,
+    "consecutive_failures": 2,
     "success_rate": 0,
-    "last_error": "codex: codex exited 1: {\"type\":\"thread.started\",\"thread_id\":\"01a26baf-e5b0-71c0-b43f-fb1b21a43b1d\"} {\"type\":\"turn.started\"} {\"type\":\"error\",\"messag",
+    "last_error": "codex: codex exited 1: {\"type\":\"thread.started\",\"thread_id\":\"01a26e4f-4621-7032-b830-3b17f2233e24\"} {\"type\":\"turn.started\"} {\"type\":\"error\",\"messag",
     "last_dispatch": "2026-12-13T07:29:48Z"
   },
   "you-web-search": {
