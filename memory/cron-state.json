@@ -33,14 +33,14 @@
     "last_error": "codex: codex exited 1: {\"type\":\"thread.started\",\"thread_id\":\"01a26bab-0261-7461-8dcb-095ba06a9202\"} {\"type\":\"turn.started\"} {\"type\":\"error\",\"messag"
   },
   "aeon-doctor": {
-    "last_status": "dispatched",
-    "last_failed": "2026-12-12T19:36:29Z",
-    "total_runs": 2,
+    "last_status": "failed",
+    "last_failed": "2026-12-13T07:30:47Z",
+    "total_runs": 3,
     "total_successes": 0,
-    "total_failures": 2,
-    "consecutive_failures": 2,
+    "total_failures": 3,
+    "consecutive_failures": 3,
     "success_rate": 0,
-    "last_error": "codex: codex exited 1: {\"type\":\"thread.started\",\"thread_id\":\"01a26bc1-727a-7970-b728-cfbbaf1c2797\"} {\"type\":\"turn.started\"} {\"type\":\"error\",\"messag",
+    "last_error": "codex: codex exited 1: {\"type\":\"thread.started\",\"thread_id\":\"01a26e4f-6fcd-7300-b40b-1ac164e7475d\"} {\"type\":\"turn.started\"} {\"type\":\"error\",\"messag",
     "last_dispatch": "2026-12-13T07:29:48Z"
   },
   "narrative-convergence": {
