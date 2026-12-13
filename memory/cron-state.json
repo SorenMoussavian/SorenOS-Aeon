@@ -204,14 +204,14 @@
     "last_dispatch": "2026-12-13T23:04:04Z"
   },
   "feedback-builder": {
-    "last_status": "dispatched",
-    "last_failed": "2026-12-13T07:31:04Z",
-    "total_runs": 2,
+    "last_status": "failed",
+    "last_failed": "2026-12-13T23:05:12Z",
+    "total_runs": 3,
     "total_successes": 0,
-    "total_failures": 2,
-    "consecutive_failures": 2,
+    "total_failures": 3,
+    "consecutive_failures": 3,
     "success_rate": 0,
-    "last_error": "codex: codex exited 1: {\"type\":\"thread.started\",\"thread_id\":\"01a26e4f-b952-7a60-bc99-03cf624e0e13\"} {\"type\":\"turn.started\"} {\"type\":\"error\",\"messag",
+    "last_error": "codex: codex exited 1: {\"type\":\"thread.started\",\"thread_id\":\"01a271a6-f5b1-7550-980a-940faa905398\"} {\"type\":\"turn.started\"} {\"type\":\"error\",\"messag",
     "last_dispatch": "2026-12-13T23:04:04Z"
   },
   "github-monitor": {
