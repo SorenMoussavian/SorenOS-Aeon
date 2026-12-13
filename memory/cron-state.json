@@ -77,14 +77,14 @@
     "last_dispatch": "2026-12-13T23:04:04Z"
   },
   "search-skill": {
-    "last_status": "dispatched",
-    "last_failed": "2026-12-13T07:30:38Z",
-    "total_runs": 2,
+    "last_status": "failed",
+    "last_failed": "2026-12-13T23:04:53Z",
+    "total_runs": 3,
     "total_successes": 0,
-    "total_failures": 2,
-    "consecutive_failures": 2,
+    "total_failures": 3,
+    "consecutive_failures": 3,
     "success_rate": 0,
-    "last_error": "codex: codex exited 1: {\"type\":\"thread.started\",\"thread_id\":\"01a26e4f-56a7-7663-b5cb-b318ae044fc6\"} {\"type\":\"turn.started\"} {\"type\":\"error\",\"messag",
+    "last_error": "codex: codex exited 1: {\"type\":\"thread.started\",\"thread_id\":\"01a271a6-aa0b-77b3-98ef-19eefa1ca85b\"} {\"type\":\"turn.started\"} {\"type\":\"error\",\"messag",
     "last_dispatch": "2026-12-13T23:04:04Z"
   },
   "self-improve": {
