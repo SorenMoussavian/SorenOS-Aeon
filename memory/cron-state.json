@@ -226,14 +226,14 @@
     "last_dispatch": "2026-12-13T07:29:48Z"
   },
   "posthog-errors": {
-    "last_status": "dispatched",
-    "last_failed": "2026-12-12T19:34:07Z",
-    "total_runs": 1,
+    "last_status": "failed",
+    "last_failed": "2026-12-13T07:31:08Z",
+    "total_runs": 2,
     "total_successes": 0,
-    "total_failures": 1,
-    "consecutive_failures": 1,
+    "total_failures": 2,
+    "consecutive_failures": 2,
     "success_rate": 0,
-    "last_error": "codex: codex exited 1: {\"type\":\"thread.started\",\"thread_id\":\"01a26bbf-4e6e-7722-8a77-7d898045202c\"} {\"type\":\"turn.started\"} {\"type\":\"error\",\"messag",
+    "last_error": "codex: codex exited 1: {\"type\":\"thread.started\",\"thread_id\":\"01a26e4f-c04a-7312-a842-5cc76c66185b\"} {\"type\":\"turn.started\"} {\"type\":\"error\",\"messag",
     "last_dispatch": "2026-12-13T07:29:48Z"
   },
   "pr-triage": {
