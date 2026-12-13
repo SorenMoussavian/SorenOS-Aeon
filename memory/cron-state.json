@@ -11,8 +11,8 @@
     "last_quality_score": 3
   },
   "heartbeat": {
-    "last_dispatch": "2026-12-12T17:58:34Z",
-    "last_status": "failed",
+    "last_dispatch": "2026-12-13T23:04:04Z",
+    "last_status": "dispatched",
     "last_success": "2026-11-15T14:43:07Z",
     "total_runs": 40,
     "total_successes": 10,
@@ -44,7 +44,7 @@
     "last_dispatch": "2026-12-13T07:29:48Z"
   },
   "narrative-convergence": {
-    "last_status": "failed",
+    "last_status": "dispatched",
     "last_failed": "2026-12-13T07:31:09Z",
     "total_runs": 2,
     "total_successes": 0,
@@ -52,10 +52,10 @@
     "consecutive_failures": 2,
     "success_rate": 0,
     "last_error": "codex: codex exited 1: {\"type\":\"thread.started\",\"thread_id\":\"01a26e4f-cabe-7492-8077-d4440699e300\"} {\"type\":\"turn.started\"} {\"type\":\"error\",\"messag",
-    "last_dispatch": "2026-12-13T07:29:48Z"
+    "last_dispatch": "2026-12-13T23:04:04Z"
   },
   "fleet-control": {
-    "last_status": "failed",
+    "last_status": "dispatched",
     "last_failed": "2026-12-13T07:30:55Z",
     "total_runs": 2,
     "total_successes": 0,
@@ -63,10 +63,10 @@
     "consecutive_failures": 2,
     "success_rate": 0,
     "last_error": "codex: codex exited 1: {\"type\":\"thread.started\",\"thread_id\":\"01a26e4f-97c4-7da3-b828-7f98857838ea\"} {\"type\":\"turn.started\"} {\"type\":\"error\",\"messag",
-    "last_dispatch": "2026-12-13T07:29:48Z"
+    "last_dispatch": "2026-12-13T23:04:04Z"
   },
   "aeon-update": {
-    "last_status": "failed",
+    "last_status": "dispatched",
     "last_failed": "2026-12-13T07:30:54Z",
     "total_runs": 2,
     "total_successes": 0,
@@ -74,10 +74,10 @@
     "consecutive_failures": 2,
     "success_rate": 0,
     "last_error": "codex: codex exited 1: {\"type\":\"thread.started\",\"thread_id\":\"01a26e4f-9083-7433-a25d-c4e822037e01\"} {\"type\":\"turn.started\"} {\"type\":\"error\",\"messag",
-    "last_dispatch": "2026-12-13T07:29:48Z"
+    "last_dispatch": "2026-12-13T23:04:04Z"
   },
   "search-skill": {
-    "last_status": "failed",
+    "last_status": "dispatched",
     "last_failed": "2026-12-13T07:30:38Z",
     "total_runs": 2,
     "total_successes": 0,
@@ -85,10 +85,10 @@
     "consecutive_failures": 2,
     "success_rate": 0,
     "last_error": "codex: codex exited 1: {\"type\":\"thread.started\",\"thread_id\":\"01a26e4f-56a7-7663-b5cb-b318ae044fc6\"} {\"type\":\"turn.started\"} {\"type\":\"error\",\"messag",
-    "last_dispatch": "2026-12-13T07:29:48Z"
+    "last_dispatch": "2026-12-13T23:04:04Z"
   },
   "self-improve": {
-    "last_status": "failed",
+    "last_status": "dispatched",
     "last_failed": "2026-12-13T07:30:58Z",
     "total_runs": 2,
     "total_successes": 0,
@@ -96,10 +96,10 @@
     "consecutive_failures": 2,
     "success_rate": 0,
     "last_error": "codex: codex exited 1: {\"type\":\"thread.started\",\"thread_id\":\"01a26e4f-9d42-74d1-9a12-6ca2435bd2a0\"} {\"type\":\"turn.started\"} {\"type\":\"error\",\"messag",
-    "last_dispatch": "2026-12-13T07:29:48Z"
+    "last_dispatch": "2026-12-13T23:04:04Z"
   },
   "skill-health": {
-    "last_status": "failed",
+    "last_status": "dispatched",
     "last_failed": "2026-12-13T07:30:55Z",
     "total_runs": 2,
     "total_successes": 0,
@@ -107,7 +107,7 @@
     "consecutive_failures": 2,
     "success_rate": 0,
     "last_error": "codex: codex exited 1: {\"type\":\"thread.started\",\"thread_id\":\"01a26e4f-90f2-7600-a93d-9afddb43bb13\"} {\"type\":\"turn.started\"} {\"type\":\"error\",\"messag",
-    "last_dispatch": "2026-12-13T07:29:48Z"
+    "last_dispatch": "2026-12-13T23:04:04Z"
   },
   "skill-repair": {
     "last_status": "failed",
@@ -120,7 +120,7 @@
     "last_error": "codex: codex exited 1: {\"type\":\"thread.started\",\"thread_id\":\"01a26bad-118b-76f3-b06b-21f115eeb631\"} {\"type\":\"turn.started\"} {\"type\":\"error\",\"messag"
   },
   "bd-radar": {
-    "last_status": "failed",
+    "last_status": "dispatched",
     "last_failed": "2026-12-13T07:31:09Z",
     "total_runs": 2,
     "total_successes": 0,
@@ -128,7 +128,7 @@
     "consecutive_failures": 2,
     "success_rate": 0,
     "last_error": "codex: codex exited 1: {\"type\":\"thread.started\",\"thread_id\":\"01a26e4f-d04b-7b93-afe0-dd91a30d3b28\"} {\"type\":\"turn.started\"} {\"type\":\"error\",\"messag",
-    "last_dispatch": "2026-12-13T07:29:48Z"
+    "last_dispatch": "2026-12-13T23:04:04Z"
   },
   "executor-mcp": {
     "last_status": "failed",
@@ -141,7 +141,7 @@
     "last_error": "codex: codex exited 1: {\"type\":\"thread.started\",\"thread_id\":\"01a26baf-072f-7a22-b463-0cf81adeb5a8\"} {\"type\":\"turn.started\"} {\"type\":\"error\",\"messag"
   },
   "github-trending": {
-    "last_status": "failed",
+    "last_status": "dispatched",
     "last_failed": "2026-12-13T07:30:40Z",
     "total_runs": 2,
     "total_successes": 0,
@@ -149,7 +149,7 @@
     "consecutive_failures": 2,
     "success_rate": 0,
     "last_error": "codex: codex exited 1: {\"type\":\"thread.started\",\"thread_id\":\"01a26e4f-5664-74c1-9b65-5d3893fae5d9\"} {\"type\":\"turn.started\"} {\"type\":\"error\",\"messag",
-    "last_dispatch": "2026-12-13T07:29:48Z"
+    "last_dispatch": "2026-12-13T23:04:04Z"
   },
   "glim-mcp": {
     "last_status": "failed",
@@ -162,7 +162,7 @@
     "last_error": "codex: codex exited 1: {\"type\":\"thread.started\",\"thread_id\":\"01a26baf-72fc-7620-9416-245b4fe86601\"} {\"type\":\"turn.started\"} {\"type\":\"error\",\"messag"
   },
   "pr-review": {
-    "last_status": "failed",
+    "last_status": "dispatched",
     "last_failed": "2026-12-13T07:30:36Z",
     "total_runs": 2,
     "total_successes": 0,
@@ -170,7 +170,7 @@
     "consecutive_failures": 2,
     "success_rate": 0,
     "last_error": "codex: codex exited 1: {\"type\":\"thread.started\",\"thread_id\":\"01a26e4f-4621-7032-b830-3b17f2233e24\"} {\"type\":\"turn.started\"} {\"type\":\"error\",\"messag",
-    "last_dispatch": "2026-12-13T07:29:48Z"
+    "last_dispatch": "2026-12-13T23:04:04Z"
   },
   "you-web-search": {
     "last_status": "failed",
@@ -193,7 +193,7 @@
     "last_error": "codex: codex exited 1: {\"type\":\"thread.started\",\"thread_id\":\"01a26bb1-8900-7991-b919-9b02d84110a2\"} {\"type\":\"turn.started\"} {\"type\":\"error\",\"messag"
   },
   "feature": {
-    "last_status": "failed",
+    "last_status": "dispatched",
     "last_failed": "2026-12-13T07:30:55Z",
     "total_runs": 2,
     "total_successes": 0,
@@ -201,10 +201,10 @@
     "consecutive_failures": 2,
     "success_rate": 0,
     "last_error": "codex: codex exited 1: {\"type\":\"thread.started\",\"thread_id\":\"01a26e4f-9718-79d1-9282-2fa621a36ff7\"} {\"type\":\"turn.started\"} {\"type\":\"error\",\"messag",
-    "last_dispatch": "2026-12-13T07:29:48Z"
+    "last_dispatch": "2026-12-13T23:04:04Z"
   },
   "feedback-builder": {
-    "last_status": "failed",
+    "last_status": "dispatched",
     "last_failed": "2026-12-13T07:31:04Z",
     "total_runs": 2,
     "total_successes": 0,
@@ -212,10 +212,10 @@
     "consecutive_failures": 2,
     "success_rate": 0,
     "last_error": "codex: codex exited 1: {\"type\":\"thread.started\",\"thread_id\":\"01a26e4f-b952-7a60-bc99-03cf624e0e13\"} {\"type\":\"turn.started\"} {\"type\":\"error\",\"messag",
-    "last_dispatch": "2026-12-13T07:29:48Z"
+    "last_dispatch": "2026-12-13T23:04:04Z"
   },
   "github-monitor": {
-    "last_status": "failed",
+    "last_status": "dispatched",
     "last_failed": "2026-12-13T07:30:47Z",
     "total_runs": 2,
     "total_successes": 0,
@@ -223,10 +223,10 @@
     "consecutive_failures": 2,
     "success_rate": 0,
     "last_error": "codex: codex exited 1: {\"type\":\"thread.started\",\"thread_id\":\"01a26e4f-7829-7c40-952e-460e0a5236b7\"} {\"type\":\"turn.started\"} {\"type\":\"error\",\"messag",
-    "last_dispatch": "2026-12-13T07:29:48Z"
+    "last_dispatch": "2026-12-13T23:04:04Z"
   },
   "posthog-errors": {
-    "last_status": "failed",
+    "last_status": "dispatched",
     "last_failed": "2026-12-13T07:31:08Z",
     "total_runs": 2,
     "total_successes": 0,
@@ -234,10 +234,10 @@
     "consecutive_failures": 2,
     "success_rate": 0,
     "last_error": "codex: codex exited 1: {\"type\":\"thread.started\",\"thread_id\":\"01a26e4f-c04a-7312-a842-5cc76c66185b\"} {\"type\":\"turn.started\"} {\"type\":\"error\",\"messag",
-    "last_dispatch": "2026-12-13T07:29:48Z"
+    "last_dispatch": "2026-12-13T23:04:04Z"
   },
   "pr-triage": {
-    "last_status": "failed",
+    "last_status": "dispatched",
     "last_failed": "2026-12-13T07:30:34Z",
     "total_runs": 2,
     "total_successes": 0,
@@ -245,7 +245,7 @@
     "consecutive_failures": 2,
     "success_rate": 0,
     "last_error": "codex: codex exited 1: {\"type\":\"thread.started\",\"thread_id\":\"01a26e4f-436a-7691-ade1-6a15e82e9af7\"} {\"type\":\"turn.started\"} {\"type\":\"error\",\"messag",
-    "last_dispatch": "2026-12-13T07:29:48Z"
+    "last_dispatch": "2026-12-13T23:04:04Z"
   },
   "competitor-monitor": {
     "last_status": "failed",
