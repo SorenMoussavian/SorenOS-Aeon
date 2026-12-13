@@ -237,14 +237,14 @@
     "last_dispatch": "2026-12-13T23:04:04Z"
   },
   "pr-triage": {
-    "last_status": "dispatched",
-    "last_failed": "2026-12-13T07:30:34Z",
-    "total_runs": 2,
+    "last_status": "failed",
+    "last_failed": "2026-12-13T23:04:45Z",
+    "total_runs": 3,
     "total_successes": 0,
-    "total_failures": 2,
-    "consecutive_failures": 2,
+    "total_failures": 3,
+    "consecutive_failures": 3,
     "success_rate": 0,
-    "last_error": "codex: codex exited 1: {\"type\":\"thread.started\",\"thread_id\":\"01a26e4f-436a-7691-ade1-6a15e82e9af7\"} {\"type\":\"turn.started\"} {\"type\":\"error\",\"messag",
+    "last_error": "codex: codex exited 1: {\"type\":\"thread.started\",\"thread_id\":\"01a271a6-8a36-7972-93c5-f2f19fc0f8b6\"} {\"type\":\"turn.started\"} {\"type\":\"error\",\"messag",
     "last_dispatch": "2026-12-13T23:04:04Z"
   },
   "competitor-monitor": {
