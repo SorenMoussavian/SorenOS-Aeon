@@ -99,14 +99,14 @@
     "last_dispatch": "2026-12-13T23:04:04Z"
   },
   "skill-health": {
-    "last_status": "dispatched",
-    "last_failed": "2026-12-13T07:30:55Z",
-    "total_runs": 2,
+    "last_status": "failed",
+    "last_failed": "2026-12-13T23:04:55Z",
+    "total_runs": 3,
     "total_successes": 0,
-    "total_failures": 2,
-    "consecutive_failures": 2,
+    "total_failures": 3,
+    "consecutive_failures": 3,
     "success_rate": 0,
-    "last_error": "codex: codex exited 1: {\"type\":\"thread.started\",\"thread_id\":\"01a26e4f-90f2-7600-a93d-9afddb43bb13\"} {\"type\":\"turn.started\"} {\"type\":\"error\",\"messag",
+    "last_error": "codex: codex exited 1: {\"type\":\"thread.started\",\"thread_id\":\"01a271a6-ac2e-7971-8d01-5f532d8a7438\"} {\"type\":\"turn.started\"} {\"type\":\"error\",\"messag",
     "last_dispatch": "2026-12-13T23:04:04Z"
   },
   "skill-repair": {
