@@ -140,11 +140,6 @@ permissions:
 env:
   FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: true
   NODE_OPTIONS: '--no-deprecation'
-  # Fleet Watcher opt-in secrets — hoisted to workflow-level so that
-  # `if: env.FLEET_ENDPOINT != ''` in the preflight/postflight steps can
-  # actually see them. (Step-level env is NOT available in step `if:` clauses.)
-  FLEET_ENDPOINT: ${{ secrets.FLEET_ENDPOINT }}
-  FLEET_TOKEN:    ${{ secrets.FLEET_TOKEN }}
   # Langfuse trigger label (scripts/langfuse-otel.sh): the Scheduler passes
   # trigger=cron and chain-runner trigger=chain, so a cron run, a chain step and
   # a manual Run now no longer all read workflow_dispatch.
@@ -176,8 +171,69 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  maintenance:
+    if: (github.event_name == 'workflow_dispatch' || github.event_name == 'workflow_call') && vars.SORENOS_AEON_EXECUTION_MODE != 'reviewed-production' && !(github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main' && vars.SORENOS_AEON_EXECUTION_MODE == 'public-free-pilot')
+    runs-on: ubuntu-24.04
+    permissions: {}
+    timeout-minutes: 2
+    steps:
+      - run: |
+          echo "::error::Aeon execution is in maintenance mode"
+          exit 1
+
+  public_free_canary:
+    if: github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main' && vars.SORENOS_AEON_EXECUTION_MODE == 'public-free-pilot'
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: read
+    timeout-minutes: 15
+    steps:
+      - name: Validate explicit canary request
+        env:
+          REQUEST_SKILL: ${{ inputs.skill }}
+          REQUEST_TRIGGER: ${{ inputs.trigger }}
+          REQUEST_MODEL: ${{ inputs.model }}
+          REQUEST_HARNESS: ${{ inputs.harness }}
+          REQUEST_VAR: ${{ inputs.var }}
+          REQUEST_CHAIN: ${{ inputs.chain_context_file }}
+          REQUEST_DISPATCH: ${{ inputs.dispatch_id }}
+        run: |
+          set -euo pipefail
+          test "$REQUEST_SKILL" = "sorenos-free-canary"
+          test "$REQUEST_TRIGGER" = "public-free-pilot"
+          test "$REQUEST_MODEL" = "(config default)"
+          test "$REQUEST_HARNESS" = "(config default)" || test "$REQUEST_HARNESS" = "codex"
+          test -z "$REQUEST_VAR$REQUEST_CHAIN$REQUEST_DISPATCH"
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+          fetch-depth: 1
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1
+        with:
+          node-version: '22'
+      - uses: ./.github/actions/install-bubblewrap
+        with:
+          strict: 'true'
+          save-cache: 'false'
+      - name: Stage pinned Codex without model credentials
+        env:
+          H: codex
+          HM: openrouter/free
+          AUTH_MODE: openrouter
+        run: |
+          set -euo pipefail
+          mkdir -m 700 "$RUNNER_TEMP/sorenos-free-home"
+          HOME="$RUNNER_TEMP/sorenos-free-home" bash scripts/install-harness.sh codex
+      - name: Execute isolated free-route canary
+        env:
+          SORENOS_OPENROUTER_FREE_KEY: ${{ secrets.SORENOS_OPENROUTER_FREE_KEY }}
+        run: python3 scripts/sorenos-public-free-canary.py
+
   run:
-    if: github.event_name != 'issues' || github.event.label.name == 'ai-build'
+    if: vars.SORENOS_AEON_EXECUTION_MODE == 'reviewed-production' && (github.event_name != 'issues' || github.event.label.name == 'ai-build')
+    env:
+      FLEET_ENDPOINT: ${{ secrets.FLEET_ENDPOINT }}
+      FLEET_TOKEN: ${{ secrets.FLEET_TOKEN }}
     runs-on: ${{ vars.AEON_RUNNER || 'ubuntu-24.04' }}
     timeout-minutes: 50
 

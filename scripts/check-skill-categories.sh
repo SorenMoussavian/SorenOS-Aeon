@@ -23,6 +23,11 @@ NEW_FROM_TEMPLATE="$ROOT/bin/new-from-template"
 missing=()
 invalid=()
 
+# Pinned, explicitly disabled community imports may retain their original
+# frontmatter without an Aeon-specific category. Templates and active skills
+# still require a valid category; an invalid declared category never qualifies.
+imported=$(node "$ROOT/scripts/imported-skill-metadata.js")
+
 # Skills, plus the templates bin/new-from-template copies from: a template's
 # category is the default a scaffolded skill ships with, so an out-of-vocabulary
 # one would fail this same check on the first skill made from it.
@@ -42,6 +47,10 @@ for skill_file in "$SKILLS_DIR"/*/SKILL.md "$TEMPLATES_DIR"/*/SKILL.md; do
   ' "$skill_file")
 
   if [[ -z "$cat" ]]; then
+    if [[ "$skill_file" == "$SKILLS_DIR"/* ]] && grep -Fxq -- "$slug" <<<"$imported"; then
+      echo "skill-categories: installed, disabled community skill: $slug"
+      continue
+    fi
     missing+=("$slug")
     continue
   fi

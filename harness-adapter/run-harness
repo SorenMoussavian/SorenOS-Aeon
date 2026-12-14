@@ -70,6 +70,11 @@ if [ -z "$MODE" ]; then
   if [ -n "$ALLOWED" ] && ! tools_has_write "$ALLOWED"; then MODE=read-only; else MODE=write; fi
 fi
 
+if [ "${AEON_REQUIRE_OS_SANDBOX:-0}" = "1" ] && { [ "$MODE" != "read-only" ] || [ "$SANDBOX" != "auto" ]; }; then
+  echo "error: required read-only OS sandbox cannot be disabled" >&2
+  exit 2
+fi
+
 RH_TMPDIR=$(mktemp -d "${TMPDIR:-/tmp}/run-harness.XXXXXX")
 trap 'rm -rf "$RH_TMPDIR"' EXIT
 cat > "$RH_TMPDIR/prompt.txt"
@@ -151,6 +156,10 @@ if [ "$MODE" = "read-only" ] && [ "$SANDBOX" = "auto" ]; then
         CMD=("${SB[@]}" "${CMD[@]}")
         echo "read-only: workspace write-locked via ${SB[0]}" >&2
       else
+        if [ "${AEON_REQUIRE_OS_SANDBOX:-0}" = "1" ]; then
+          echo "error: required OS sandbox unavailable" >&2
+          exit 2
+        fi
         echo "warning: no OS sandbox available — read-only is advisory for $HARNESS on this machine" >&2
       fi
       ;;

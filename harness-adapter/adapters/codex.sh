@@ -63,6 +63,10 @@ case "${RH_MODEL:-}" in
   "" | default | claude-* | grok-*) ;;
   *) MODEL_ARGS=(--model "$RH_MODEL") ;;
 esac
+if [ "${AEON_STRICT_MODEL:-0}" = "1" ] && [ "${#MODEL_ARGS[@]}" -ne 2 ]; then
+  echo "error: strict model selection requires an explicit model" >&2
+  exit 2
+fi
 
 # Sandbox. codex is the only harness with a native kernel sandbox, but its
 # `--sandbox read-only` ALSO blocks the network: network_access lives under
@@ -151,7 +155,7 @@ rc=$?
 # (ChatGPT login: "The 'gpt-5.6' model is not supported when using Codex with a
 # ChatGPT account."; API key: "does not exist or you do not have access").
 # Retry once on the account default instead of failing the run.
-if [ $rc -ne 0 ] && [ ${#MODEL_ARGS[@]} -gt 0 ] \
+if [ "${AEON_STRICT_MODEL:-0}" != "1" ] && [ $rc -ne 0 ] && [ ${#MODEL_ARGS[@]} -gt 0 ] \
   && grep -qE "model is not supported|does not exist or you do not have access|model_not_found" "$EVENTS" 2>/dev/null; then
   echo "::warning::codex refused model ${RH_MODEL//[^A-Za-z0-9._:\/@+-]/_}; retried on the account default" >&2
   MODEL_ARGS=()
