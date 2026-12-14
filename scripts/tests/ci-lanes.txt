@@ -110,3 +110,4 @@
 
 1 | filing-registry sync-with-change (last_synced) | bash scripts/tests/test_filing_registry_sync.sh
 4 | public free canary unit tests | python3 scripts/tests/test_sorenos_free_canary.py
+4 | imported skill metadata compatibility tests | node --test scripts/tests/test_imported_skill_metadata.js

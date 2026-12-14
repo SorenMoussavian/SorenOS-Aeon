@@ -18,6 +18,7 @@
 
 const fs = require('fs')
 const path = require('path')
+const { loadDisabledUncategorizedImports } = require('../scripts/imported-skill-metadata.js')
 
 const ROOT = path.resolve(__dirname, '..')
 const ICONS_JSON = path.join(ROOT, 'catalog', 'skill-icons.json')
@@ -77,8 +78,10 @@ function main() {
   const skills = loadJson(SKILLS_JSON).skills || []
   const categoryBySlug = Object.fromEntries(skills.map((s) => [s.slug, s.category]))
 
-  // Coverage: every catalog skill must have a glyph.
-  const missing = skills.map((s) => s.slug).filter((slug) => !icons[slug])
+  // First-party and active skills require glyphs. Disabled pinned community
+  // imports without Aeon metadata retain the installed-pack UI fallback.
+  const installed = loadDisabledUncategorizedImports(ROOT)
+  const missing = skills.filter((s) => !icons[s.slug] && !(s.category === 'other' && installed.has(s.slug))).map((s) => s.slug)
   if (missing.length) {
     console.error(`generate-skill-icons: missing glyphs for ${missing.length} skill(s): ${missing.join(', ')}`)
     console.error('Add them to catalog/skill-icons.json.')

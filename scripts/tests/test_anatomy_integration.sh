@@ -66,8 +66,8 @@ if (!entry || entry.files < 1 || !entry.sha || !entry.updated) throw new Error('
 if (entry.name !== 'Anatomy') throw new Error('anatomy catalog name should come from metadata.title');
 NODE
 
-node scripts/validate-config.js >/dev/null
-bash scripts/check-skill-categories.sh >/dev/null
-node bin/generate-skill-icons --check >/dev/null
+node scripts/validate-config.js
+bash scripts/check-skill-categories.sh
+node bin/generate-skill-icons --check
 
 echo "anatomy integration: ok"
