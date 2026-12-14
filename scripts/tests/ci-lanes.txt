@@ -109,3 +109,4 @@
 1 | aeon-update plan/apply tests | python3 scripts/tests/test_aeon_update.py
 
 1 | filing-registry sync-with-change (last_synced) | bash scripts/tests/test_filing_registry_sync.sh
+4 | public free canary unit tests | python3 scripts/tests/test_sorenos_free_canary.py
