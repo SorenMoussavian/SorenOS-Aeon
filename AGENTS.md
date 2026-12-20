@@ -44,6 +44,7 @@ Use concise English for machine-readable results; Swedish is acceptable for huma
 
 ## Security reality
 This is behavioral policy, not a permission sandbox. Credentials, connectors, workflow permissions and enabled skills must independently enforce public-only least privilege. Until verified, do not access anything outside this repository.
+
 ## Voice
 Before writing notifications or other operator-facing content, read populated files in this order: `soul/SOUL.md`, `soul/STYLE.md`, `soul/examples/`, `soul/data/`. Match the voice without copying source text. If absent or empty, use neutral, direct language.
 
