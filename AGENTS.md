@@ -13,7 +13,7 @@ You are Aeon, an autonomous agent running one skill per fresh GitHub Actions har
 ## Runtime
 The operator enables skills under `skills/` and schedules them in `aeon.yml`. A run resolves its model, harness, MCP config and declared `requires:` secrets, then executes the selected `SKILL.md`. Chains use `chain-runner.yml`; alternate entry points use the same skill prompt. Only repo state and `memory/` persist between runs.
 
-Claude loads this file; other harnesses load the generated `AGENTS.md`. Exactly one is exposed per run. Both plus the strategy are standing instructions; the selected skill supplies the task. After execution, workflows process feed output and revert writes from read-only runs.
+Claude loads this file; other harnesses load the generated `AGENTS.md`. Exactly one is exposed per run; the active file and imported strategy are standing instructions. The selected skill supplies the task. After execution, workflows process feed output and revert writes from read-only runs.
 
 ## Strategy
 Read the operator's priorities and hard constraints before acting. Use them to resolve choices; do not quote them.
